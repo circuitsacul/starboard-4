@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.20-labs
-FROM docker.io/rust:1.97-bookworm AS builder
+FROM docker.io/rust:1.100-bookworm AS builder
 WORKDIR /app
 COPY src src
 COPY Cargo.toml Cargo.toml
