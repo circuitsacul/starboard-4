@@ -5,10 +5,14 @@ pub fn modify_yt_embed(embed: &mut Embed) {
 
     if let Some(thumb) = std::mem::take(&mut embed.thumbnail) {
         embed.image = Some(EmbedImage {
+            url: thumb.url,
             height: None,
             width: None,
             proxy_url: None,
-            url: thumb.url,
+            content_type: None,
+            placeholder: None,
+            placeholder_version: None,
+            flags: None,
         });
     }
 }

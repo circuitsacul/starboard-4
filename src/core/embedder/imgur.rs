@@ -28,10 +28,14 @@ pub fn modify_imgur_embed(mut embed: Embed) -> ImgurResult {
         && let Some(url) = modify_imgur_url(&thumb.url)
     {
         embed.image = Some(EmbedImage {
+            url,
             height: None,
             width: None,
             proxy_url: None,
-            url,
+            content_type: None,
+            placeholder: None,
+            placeholder_version: None,
+            flags: None,
         });
     }
 

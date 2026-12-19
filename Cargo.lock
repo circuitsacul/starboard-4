@@ -2845,8 +2845,9 @@ checksum = "e421abadd41a4225275504ea4d6566923418b7f05506fbc9c0fe86ba7396114b"
 
 [[package]]
 name = "twilight-gateway"
-version = "0.17.1"
-source = "git+https://github.com/twilight-rs/twilight.git?rev=debf45a7a7caa72b7271073ca9683ff68fc306e2#debf45a7a7caa72b7271073ca9683ff68fc306e2"
+version = "0.18.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d8c9e5765f6cd5abb3cc936bd6bcf92f69414e2fe247764e150982664441cd50"
 dependencies = [
  "bitflags",
  "fastrand",
@@ -2865,8 +2866,9 @@ dependencies = [
 
 [[package]]
 name = "twilight-gateway-queue"
-version = "0.17.0"
-source = "git+https://github.com/twilight-rs/twilight.git?rev=debf45a7a7caa72b7271073ca9683ff68fc306e2#debf45a7a7caa72b7271073ca9683ff68fc306e2"
+version = "0.18.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "89d36c3d0dfd786f7fb636feb479d1d65144b2e217fc763e1acd8ac0e9e99778"
 dependencies = [
  "tokio",
  "tracing",
@@ -2874,8 +2876,9 @@ dependencies = [
 
 [[package]]
 name = "twilight-http"
-version = "0.17.1"
-source = "git+https://github.com/twilight-rs/twilight.git?rev=debf45a7a7caa72b7271073ca9683ff68fc306e2#debf45a7a7caa72b7271073ca9683ff68fc306e2"
+version = "0.18.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f6e0c109c978d39708f6db201cb560a3bd01bd40ac2bedd1d8aa957e7bfb7f64"
 dependencies = [
  "brotli-decompressor",
  "fastrand",
@@ -2897,8 +2900,9 @@ dependencies = [
 
 [[package]]
 name = "twilight-http-ratelimiting"
-version = "0.17.1"
-source = "git+https://github.com/twilight-rs/twilight.git?rev=debf45a7a7caa72b7271073ca9683ff68fc306e2#debf45a7a7caa72b7271073ca9683ff68fc306e2"
+version = "0.18.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "076ca13229e378a4579b78e7579327e007ad462a50512cceb3b624dc1c3afb88"
 dependencies = [
  "hashbrown 0.16.1",
  "tokio",
@@ -2908,9 +2912,9 @@ dependencies = [
 
 [[package]]
 name = "twilight-interactions"
-version = "0.17.1"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7aa45cfc23909552f48b91d44b4bb61f10d8753a493c7bd98a6e12abd4814909"
+checksum = "02ef8ce64a62ebe020a38d8a6c2b7448820815a54eecb5d3f709f307088f0791"
 dependencies = [
  "twilight-interactions-derive",
  "twilight-model",
@@ -2918,27 +2922,29 @@ dependencies = [
 
 [[package]]
 name = "twilight-interactions-derive"
-version = "0.17.1"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fd867d65571c9d9e688f14b598ec5323eb6536b94981a6cbfad0fc5fbd26eaa3"
+checksum = "df4d03967955aa9b04058ab6e8b94022ba4c1dee4646d14b8d274c91a5e58c91"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 2.0.119",
+ "syn 3.0.3",
 ]
 
 [[package]]
 name = "twilight-mention"
-version = "0.17.0"
-source = "git+https://github.com/twilight-rs/twilight.git?rev=debf45a7a7caa72b7271073ca9683ff68fc306e2#debf45a7a7caa72b7271073ca9683ff68fc306e2"
+version = "0.18.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6fdd7391de3c77ff7ee09b9e5a83e4b0fb8f4467c4700f747304515a5251d88a"
 dependencies = [
  "twilight-model",
 ]
 
 [[package]]
 name = "twilight-model"
-version = "0.17.1"
-source = "git+https://github.com/twilight-rs/twilight.git?rev=debf45a7a7caa72b7271073ca9683ff68fc306e2#debf45a7a7caa72b7271073ca9683ff68fc306e2"
+version = "0.18.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f8fdf271db1a859666b6ce10bb1bba03bf8d2bc55e13cdb1f70da75a7b8ae962"
 dependencies = [
  "bitflags",
  "serde",
@@ -2949,10 +2955,11 @@ dependencies = [
 
 [[package]]
 name = "twilight-standby"
-version = "0.17.0"
-source = "git+https://github.com/twilight-rs/twilight.git?rev=debf45a7a7caa72b7271073ca9683ff68fc306e2#debf45a7a7caa72b7271073ca9683ff68fc306e2"
+version = "0.18.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3c177527e4312918c9f182a3d7e27b635eb9632c7fc7ff9d08c9da690671dbfa"
 dependencies = [
- "dashmap 5.5.3",
+ "dashmap 6.2.1",
  "futures-core",
  "tokio",
  "tracing",
@@ -2961,8 +2968,9 @@ dependencies = [
 
 [[package]]
 name = "twilight-util"
-version = "0.17.0"
-source = "git+https://github.com/twilight-rs/twilight.git?rev=debf45a7a7caa72b7271073ca9683ff68fc306e2#debf45a7a7caa72b7271073ca9683ff68fc306e2"
+version = "0.18.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "af846db90ea6db2b2dad6134ff761732bf53f9d05c6f269e81def7121ec68da4"
 dependencies = [
  "twilight-model",
  "twilight-validate",
@@ -2970,8 +2978,9 @@ dependencies = [
 
 [[package]]
 name = "twilight-validate"
-version = "0.17.0"
-source = "git+https://github.com/twilight-rs/twilight.git?rev=debf45a7a7caa72b7271073ca9683ff68fc306e2#debf45a7a7caa72b7271073ca9683ff68fc306e2"
+version = "0.18.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b60c92a02111538020a9d3f19fade997c81ab20554d38abecd0c9c10dc9b5ad9"
 dependencies = [
  "twilight-model",
 ]
